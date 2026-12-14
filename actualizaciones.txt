@@ -1,2 +1,4 @@
 Configuration Windows Update.
 Activer les mises à jour automatiques.
+
+Vérifier les mises à jour de sécurité.
