@@ -1,0 +1,2 @@
+Configuration Windows Update.
+Activer les mises à jour automatiques.
