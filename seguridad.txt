@@ -1,0 +1,2 @@
+Configuration de sécurité Windows.
+Activer Windows Defender.
