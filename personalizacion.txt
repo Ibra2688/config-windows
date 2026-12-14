@@ -1,2 +1,3 @@
 Personnalisation de Windows.
 Changer le fond d'écran.
+Personnaliser les couleurs du système.
